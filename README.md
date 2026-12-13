@@ -18,7 +18,7 @@ How do these companies compare on size, profitability and balance sheet strength
 * Coca-Cola and Apple turn revenue into profit well (27.34% and 26.92%).
 
 ## Report pages
-1. **Executive Overview:** KPI cards, a company scorecard with conditional formatting, a margin against leverage scatter plot, and key takeaways.
+1. **Executive Overview (shown above):** KPI cards, a company scorecard with conditional formatting, a margin against leverage scatter plot, and key takeaways.
 2. **Financial Position:** revenue, net income, operating cash flow, total assets and total liabilities by company.
 3. **Profitability and Leverage:** net profit margin and debt to assets by company.
 
