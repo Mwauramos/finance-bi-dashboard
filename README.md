@@ -1,5 +1,7 @@
 # Finance Business Intelligence Dashboard
 
+[Download the Power BI release](https://github.com/Mwauramos/finance-bi-dashboard/releases/latest) · [Preview the executive dashboard](reports/screenshots/1_executive_overview.jpeg)
+
 A three page Power BI report comparing six large US companies (Amazon, Apple, Coca-Cola, Microsoft, PepsiCo and Walmart) on financial performance, financial position, profitability and leverage, built from SEC filings.
 
 **Tools:** Power BI, Power Query, DAX, data modelling
